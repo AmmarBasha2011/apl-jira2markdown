@@ -1,0 +1,20 @@
+{
+  "name": "jira2markdown",
+  "package": "jira2markdown",
+  "version": "1.0.0",
+  "title": "مكتبة jira2markdown — مكتبة jira2markdown للغة APL للغة APL",
+  "description": "مكتبة jira2markdown للغة APL. كلمات عربية للغة APL تلف حزمة jira2markdown.",
+  "entry": "jira2markdown_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "jira2markdown"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "jira2markdown"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-jira2markdown"
+}
